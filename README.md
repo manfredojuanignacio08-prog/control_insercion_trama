@@ -36,6 +36,7 @@ docs/             Documentación de apoyo
 database/         El esquema completo, para levantar la base desde cero
 documentacion_proyecto/   Los documentos de la Carpeta del Proyecto
 modelado_3d/      El modelo 3D del gabinete (Three.js), para abrir en el navegador
+ia_telar/         Una IA hecha desde cero que responde preguntas sobre el proyecto (API con clave)
 pruebas_qa/       ESLint, html-validate y Playwright (no forma parte del servidor publicado)
 Manuales/         El manual de uso, en PDF
 presentacion_final/      La presentación del proyecto y el cálculo del precio (los videos
